@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.29
+
+- Automated release prepared from `master`.
+- Review merged changes in GitHub pull requests and commit history before publishing.
+
 ## 0.0.28
 
 - Automated release prepared from `master`.
